@@ -26,6 +26,6 @@ jobs:
 
       - name: Compress Images
         # pinned to a commit: this job holds a write token
-        uses: calibreapp/image-actions@26d5b54006db4da7a1b29903f33404a6f77b58cf # main, 2026-09-02
+        uses: calibreapp/image-actions@761ca74da1e23f79c4892b4311e153f2d93780eb # main, 2026-09-02
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
